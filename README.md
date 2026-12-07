@@ -6,7 +6,7 @@ You sprint a glowing two-lane corridor, swap lanes to dodge hazards, collect gre
 
 ## Install on iPhone (no Mac required)
 
-GitHub Actions on `macos-14` builds an **unsigned** `.ipa` (a zip of `Payload/TwoLaneArmyRunner.app`). Sideloadly re-signs it with your Apple ID.
+GitHub Actions on a hosted Mac (`macos-15`; GitHub retired `macos-14` in Nov 2026) builds an **unsigned** `.ipa` (a zip of `Payload/TwoLaneArmyRunner.app`). Sideloadly re-signs it with your Apple ID.
 
 1. Open **[Actions](https://github.com/gookberk/two-lane-army-runner/actions/workflows/ios-ipa.yml)**.
 2. Wait for **Build unsigned IPA** to finish on `main`, or run it with **Run workflow**.
