@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CCC6C8E83F7327E44F6AED4D /* ArmyRunnerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AF201C401991CEA8455E06 /* ArmyRunnerApp.swift */; };
+		2A8F5CFFD87674FB2B9862C3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16260C585190F1B74295BB31 /* ContentView.swift */; };
+		056DE7B0AE52C83463427164 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4CBF63FC76A8861CCBD27DE /* Palette.swift */; };
+		E7317AA0BF9D140B990B7940 /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F866E14DED9434CC90C97C28 /* GameConfig.swift */; };
+		11F6B754106546904B9324C7 /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81CE9FBBC3DFA33B3DF937B7 /* GameModel.swift */; };
+		9D9A2002D3B4AD193AC7954E /* BadgeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 094A865EA6127227922A00A9 /* BadgeFactory.swift */; };
+		A7F803CBC123408C546392EE /* MeshFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 248C594820D5D09E4C41D598 /* MeshFactory.swift */; };
+		2993B8036773A6D1772BBF1E /* WorldBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EAF7D4D811FEBAF3B6F83C4 /* WorldBuilder.swift */; };
+		21F4E2D6EF58468E97AFC295 /* SpawnDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8540B97B89CFBB684F8B043E /* SpawnDirector.swift */; };
+		2CCE35D167BE79BD620A1746 /* ArmyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DFFDC17916A68350DB969C0 /* ArmyController.swift */; };
+		1AF556F734725ED46DAA50BE /* AudioController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25938DDA890A4A18B9ABFC25 /* AudioController.swift */; };
+		D966BE4100F639F5B27EE90B /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D212571087C74B20B9BBDB1A /* GameEngine.swift */; };
+		02A345035948704D90D66696 /* GameSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8D1EA7304F9347C23939EA2 /* GameSceneView.swift */; };
+		777A57F597448FD55B0DFFAE /* HUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E0F2FC2616A0C0FC1438362 /* HUDView.swift */; };
+		9F2E68C56C09406D3AE3B1F8 /* OverlayViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF1A8AA79C337357B547CAA /* OverlayViews.swift */; };
+		7F541BB7BBCE1C0E2C548264 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */; };
+		C2802A2F8D194540369160F5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 679BFC64045B7A920B665A69 /* Preview Assets.xcassets */; };
+		B6401F64617E6170495E8F7D /* swap.wav in Resources */ = {isa = PBXBuildFile; fileRef = F4A7EB4475F369DE16344C7E /* swap.wav */; };
+		F3D3FE2A6D5953DA2E31DB0D /* collect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 384AE5699DCEC73A02BF6D92 /* collect.wav */; };
+		7406A5256AEAE42A3E9C2411 /* fight.wav in Resources */ = {isa = PBXBuildFile; fileRef = 41D1AD0407BA96AD1A442888 /* fight.wav */; };
+		7D6532DBD7129143D9E4CE11 /* death.wav in Resources */ = {isa = PBXBuildFile; fileRef = 072F5EB49D2FB6A38AD10449 /* death.wav */; };
+		5EAA8861A82213B2BFCA61CF /* pulse.wav in Resources */ = {isa = PBXBuildFile; fileRef = 149457A1C4CD391E3D80CB8C /* pulse.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		38A007151ABE87CC01A5B6E9 /* TwoLaneArmyRunner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwoLaneArmyRunner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57AF201C401991CEA8455E06 /* ArmyRunnerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArmyRunnerApp.swift; sourceTree = "<group>"; };
+		16260C585190F1B74295BB31 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A4CBF63FC76A8861CCBD27DE /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		F866E14DED9434CC90C97C28 /* GameConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameConfig.swift; sourceTree = "<group>"; };
+		81CE9FBBC3DFA33B3DF937B7 /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		094A865EA6127227922A00A9 /* BadgeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeFactory.swift; sourceTree = "<group>"; };
+		248C594820D5D09E4C41D598 /* MeshFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshFactory.swift; sourceTree = "<group>"; };
+		2EAF7D4D811FEBAF3B6F83C4 /* WorldBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldBuilder.swift; sourceTree = "<group>"; };
+		8540B97B89CFBB684F8B043E /* SpawnDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpawnDirector.swift; sourceTree = "<group>"; };
+		3DFFDC17916A68350DB969C0 /* ArmyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArmyController.swift; sourceTree = "<group>"; };
+		25938DDA890A4A18B9ABFC25 /* AudioController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioController.swift; sourceTree = "<group>"; };
+		D212571087C74B20B9BBDB1A /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		C8D1EA7304F9347C23939EA2 /* GameSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSceneView.swift; sourceTree = "<group>"; };
+		7E0F2FC2616A0C0FC1438362 /* HUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDView.swift; sourceTree = "<group>"; };
+		EEF1A8AA79C337357B547CAA /* OverlayViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayViews.swift; sourceTree = "<group>"; };
+		8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		679BFC64045B7A920B665A69 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F4A7EB4475F369DE16344C7E /* swap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = swap.wav; sourceTree = "<group>"; };
+		384AE5699DCEC73A02BF6D92 /* collect.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = collect.wav; sourceTree = "<group>"; };
+		41D1AD0407BA96AD1A442888 /* fight.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = fight.wav; sourceTree = "<group>"; };
+		072F5EB49D2FB6A38AD10449 /* death.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = death.wav; sourceTree = "<group>"; };
+		149457A1C4CD391E3D80CB8C /* pulse.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pulse.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7B8633C7EB6F5CB13673C25D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6CFC827E67DCAE34C72B9CED = {
+			isa = PBXGroup;
+			children = (
+				1DF401F405384E02A0BF02D3 /* TwoLaneArmyRunner */,
+				021F2B7F3E0C61452C987484 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		021F2B7F3E0C61452C987484 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38A007151ABE87CC01A5B6E9 /* TwoLaneArmyRunner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1DF401F405384E02A0BF02D3 /* TwoLaneArmyRunner */ = {
+			isa = PBXGroup;
+			children = (
+				57AF201C401991CEA8455E06 /* ArmyRunnerApp.swift */,
+				16260C585190F1B74295BB31 /* ContentView.swift */,
+				A4CBF63FC76A8861CCBD27DE /* Palette.swift */,
+				C2CB15F68E37BAEE7F746D40 /* Game */,
+				30043B942A272B6D1424E1F0 /* UI */,
+				6D272A03D769E7BC58F19E22 /* Sounds */,
+				8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */,
+				9493BDC49DD17DE2EB847041 /* Preview Content */,
+			);
+			path = TwoLaneArmyRunner;
+			sourceTree = "<group>";
+		};
+		C2CB15F68E37BAEE7F746D40 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				F866E14DED9434CC90C97C28 /* GameConfig.swift */,
+				81CE9FBBC3DFA33B3DF937B7 /* GameModel.swift */,
+				094A865EA6127227922A00A9 /* BadgeFactory.swift */,
+				248C594820D5D09E4C41D598 /* MeshFactory.swift */,
+				2EAF7D4D811FEBAF3B6F83C4 /* WorldBuilder.swift */,
+				8540B97B89CFBB684F8B043E /* SpawnDirector.swift */,
+				3DFFDC17916A68350DB969C0 /* ArmyController.swift */,
+				25938DDA890A4A18B9ABFC25 /* AudioController.swift */,
+				D212571087C74B20B9BBDB1A /* GameEngine.swift */,
+				C8D1EA7304F9347C23939EA2 /* GameSceneView.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		30043B942A272B6D1424E1F0 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				7E0F2FC2616A0C0FC1438362 /* HUDView.swift */,
+				EEF1A8AA79C337357B547CAA /* OverlayViews.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		6D272A03D769E7BC58F19E22 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				F4A7EB4475F369DE16344C7E /* swap.wav */,
+				384AE5699DCEC73A02BF6D92 /* collect.wav */,
+				41D1AD0407BA96AD1A442888 /* fight.wav */,
+				072F5EB49D2FB6A38AD10449 /* death.wav */,
+				149457A1C4CD391E3D80CB8C /* pulse.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		9493BDC49DD17DE2EB847041 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				679BFC64045B7A920B665A69 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* TwoLaneArmyRunner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31E86DDF88338A132286D872 /* Build configuration list for PBXNativeTarget "TwoLaneArmyRunner" */;
+			buildPhases = (
+				E4F78730D65EE9F55E2BAC2F /* Sources */,
+				7B8633C7EB6F5CB13673C25D /* Frameworks */,
+				C52ABA055DA4D0050382EB56 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TwoLaneArmyRunner;
+			productName = TwoLaneArmyRunner;
+			productReference = 38A007151ABE87CC01A5B6E9 /* TwoLaneArmyRunner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0E8A3AD980EC179856012B7E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B21C1D195CCB6F2828E1C10C /* Build configuration list for PBXProject "TwoLaneArmyRunner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6CFC827E67DCAE34C72B9CED;
+			productRefGroup = 021F2B7F3E0C61452C987484 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* TwoLaneArmyRunner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C52ABA055DA4D0050382EB56 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F541BB7BBCE1C0E2C548264 /* Assets.xcassets in Resources */,
+				C2802A2F8D194540369160F5 /* Preview Assets.xcassets in Resources */,
+				B6401F64617E6170495E8F7D /* swap.wav in Resources */,
+				F3D3FE2A6D5953DA2E31DB0D /* collect.wav in Resources */,
+				7406A5256AEAE42A3E9C2411 /* fight.wav in Resources */,
+				7D6532DBD7129143D9E4CE11 /* death.wav in Resources */,
+				5EAA8861A82213B2BFCA61CF /* pulse.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E4F78730D65EE9F55E2BAC2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCC6C8E83F7327E44F6AED4D /* ArmyRunnerApp.swift in Sources */,
+				2A8F5CFFD87674FB2B9862C3 /* ContentView.swift in Sources */,
+				056DE7B0AE52C83463427164 /* Palette.swift in Sources */,
+				E7317AA0BF9D140B990B7940 /* GameConfig.swift in Sources */,
+				11F6B754106546904B9324C7 /* GameModel.swift in Sources */,
+				9D9A2002D3B4AD193AC7954E /* BadgeFactory.swift in Sources */,
+				A7F803CBC123408C546392EE /* MeshFactory.swift in Sources */,
+				2993B8036773A6D1772BBF1E /* WorldBuilder.swift in Sources */,
+				21F4E2D6EF58468E97AFC295 /* SpawnDirector.swift in Sources */,
+				2CCE35D167BE79BD620A1746 /* ArmyController.swift in Sources */,
+				1AF556F734725ED46DAA50BE /* AudioController.swift in Sources */,
+				D966BE4100F639F5B27EE90B /* GameEngine.swift in Sources */,
+				02A345035948704D90D66696 /* GameSceneView.swift in Sources */,
+				777A57F597448FD55B0DFFAE /* HUDView.swift in Sources */,
+				9F2E68C56C09406D3AE3B1F8 /* OverlayViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B1DA092CD0334D786A2C8B74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		53755764522B96494FF65D07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D18DF1520A617C1167ED9E4D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TwoLaneArmyRunner/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Army Runner";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakavaaz.TwoLaneArmyRunner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		850F91C17464B2298598EC64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TwoLaneArmyRunner/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Army Runner";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakavaaz.TwoLaneArmyRunner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B21C1D195CCB6F2828E1C10C /* Build configuration list for PBXProject "TwoLaneArmyRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1DA092CD0334D786A2C8B74 /* Debug */,
+				53755764522B96494FF65D07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E86DDF88338A132286D872 /* Build configuration list for PBXNativeTarget "TwoLaneArmyRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D18DF1520A617C1167ED9E4D /* Debug */,
+				850F91C17464B2298598EC64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
