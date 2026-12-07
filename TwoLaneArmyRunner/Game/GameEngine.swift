@@ -478,7 +478,7 @@ final class GameEngine: NSObject, SCNSceneRendererDelegate {
         let look = SCNVector3(laneX * 0.22, 0.7, playerZ + GameConfig.cameraLookAhead - camZoom * 4)
         cameraNode.look(at: look, up: SCNVector3(0, 1, 0), localFront: SCNVector3(0, 0, -1))
         if let cam = cameraNode.camera {
-            cam.fieldOfView = 54 + punch * 4
+            cam.fieldOfView = CGFloat(54 + punch * 4)
         }
     }
 
