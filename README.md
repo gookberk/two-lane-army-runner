@@ -4,15 +4,23 @@ Native **iPhone** endless runner (SwiftUI + SceneKit). Portrait only. Not a web 
 
 You sprint a glowing two-lane corridor, swap lanes to dodge hazards, collect green **+N** soldiers and gold strength orbs, and auto-resolve violet fights by army count.
 
-## Open and run (Mac required)
+## Install on iPhone (no Mac required)
 
-This repo was authored on Linux, so it has **not** been built in the iOS Simulator. You need a Mac with **Xcode 15 or later**.
+GitHub Actions on `macos-14` builds an **unsigned** `.ipa` (a zip of `Payload/TwoLaneArmyRunner.app`). Sideloadly re-signs it with your Apple ID.
 
-1. Clone or unzip the project.
-2. Open `TwoLaneArmyRunner.xcodeproj` in Xcode (double-click, or `open TwoLaneArmyRunner.xcodeproj`).
-3. Pick an iPhone simulator (iPhone 15 / 16, any size). The target is iPhone only, iOS 17+.
-4. Signing: select your Team under **Signing & Capabilities**. Bundle ID is `com.sakavaaz.TwoLaneArmyRunner`.
-5. Press **Run** (⌘R).
+1. Open **[Actions](https://github.com/gookberk/two-lane-army-runner/actions/workflows/ios-ipa.yml)**.
+2. Wait for **Build unsigned IPA** to finish on `main`, or run it with **Run workflow**.
+3. Open the green run → **Artifacts** → download `two-lane-army-runner.ipa`. GitHub wraps artifacts in a zip, so you may get `two-lane-army-runner.ipa.zip`; unzip that to get the `.ipa`.
+4. On Windows or Mac, open [Sideloadly](https://sideloadly.io), drop in the `.ipa`, sign in with your Apple ID, and install to a USB-connected iPhone.
+
+Bundle ID is `com.gookberk.TwoLaneArmyRunner`. No Apple certificates or developer account files are stored in this repo.
+
+## Open in Xcode (Mac, optional)
+
+1. Clone the project and open `TwoLaneArmyRunner.xcodeproj`.
+2. Pick an iPhone simulator (iPhone 15 / 16). Target is iPhone only, iOS 17+.
+3. Signing is off for the CI IPA (`CODE_SIGNING_ALLOWED=NO`). For a local device run, set your Team under **Signing & Capabilities**.
+4. Press **Run** (⌘R).
 
 First launch shows the title card. Tap **PLAY**, wait through **3-2-1**, then run.
 
@@ -44,8 +52,8 @@ TwoLaneArmyRunner/
 
 No WKWebView. No third-party Swift packages.
 
-## What still needs a Mac
+## What still needs a Mac (optional)
 
-- Build and run in Simulator or on a device
-- Pick a signing team
-- Optional: App Store screenshots from a real device
+- Simulator / Xcode debugging
+- App Store screenshots from a real device
+- Sideloadly on Windows can install the CI `.ipa` without Xcode
