@@ -12,9 +12,11 @@ permissions:
 jobs:
   ipa:
     name: Archive unsigned IPA
-    # macos-14 was retired from GitHub Actions on 2 Nov 2026
-    # (error: configuration 'macos-14-arm64-us-default' is not supported).
-    runs-on: macos-15
+    # macos-14 retired 2 Nov 2026. macos-15 (arm64) queued 15m then
+    # "job was not acquired by Runner of type hosted" due to arm64 capacity.
+    # Intel macos-15 still cross-compiles iphoneos arm64 for Sideloadly.
+    runs-on: macos-15-intel
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v4
